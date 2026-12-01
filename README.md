@@ -1,7 +1,7 @@
 # bevy_billboard
 
-Billboard text and texture support for Bevy, forked from the abandoned
-[`bevy_mod_billboard`](https://github.com/slyedoc/bevy_mod_billboard) but updated
+Billboard text and texture support for Bevy, forked from
+[`bevy_mod_billboard`](https://github.com/kulkalkul/bevy_mod_billboard) but updated
 with bugfixes and Bevy 0.20 compatibility.
 
 ![showcase](images/showcase.png)
