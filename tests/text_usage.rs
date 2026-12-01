@@ -1,8 +1,8 @@
 use bevy::prelude::*;
 use bevy_billboard::prelude::*;
 
-// TODO: Doesn't work yet. WinitPlugin is incompatible with integration tests.
 #[test]
+#[ignore = "Doesn't work yet. WinitPlugin is incompatible with integration tests."]
 fn text_binding_compatible_with_ui() {
     fn setup_scene(mut commands: Commands, asset_server: Res<AssetServer>) {
         let fira_sans_regular_handle = asset_server.load("FiraSans-Regular.ttf");
