@@ -1,17 +1,16 @@
 [package]
-name = "bevy_mod_billboard"
-version = "0.7.0"
+name = "bevy_billboard"
+version = "0.1.0"
 edition = "2021"
 description = "Billboard text and texture support for bevy"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/kulkalkul/bevy_mod_billboard.git"
-homepage = "https://github.com/kulkalkul/bevy_mod_billboard.git"
-documentation = "https://docs.rs/bevy_mod_billboard"
+repository = "https://github.com/eira-fransham/bevy_billboard.git"
+documentation = "https://docs.rs/bevy_billboard"
 readme = "README.md"
-keywords = [ "bevy", "gamedev", "graphics", "billboard", "3dtext" ]
-categories = [ "rendering", "game-development" ]
-authors = [ "Bora Ülker" ]
-exclude = [ "images", "assets" ]
+keywords = ["bevy", "gamedev", "graphics", "billboard", "3dtext"]
+categories = ["rendering", "game-development"]
+authors = ["Bora Ülker"]
+exclude = ["images", "assets"]
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
@@ -20,18 +19,24 @@ smallvec = "1.11.0"
 bitflags = "2.3"
 
 [dependencies.bevy]
-version = "0.14"
+version = "0.20"
 default-features = false
 features = [
     "bevy_core_pipeline",
     "bevy_render",
+    "bevy_sprite_render",
     "bevy_asset",
     "bevy_text",
     "bevy_sprite",
     "bevy_winit",
+    "bevy_log",
     "x11",
     "wayland",
 ]
 
 [dev-dependencies]
-bevy = "0.14"
+bevy = "0.20"
+
+# Remove expensive debug assertions due to <https://github.com/bevyengine/bevy/issues/14291>
+[profile.dev.package.wgpu-types]
+debug-assertions = false
