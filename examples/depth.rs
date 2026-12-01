@@ -1,6 +1,6 @@
 use bevy::color::palettes;
 use bevy::prelude::*;
-use bevy_mod_billboard::prelude::*;
+use bevy_billboard::prelude::*;
 
 fn main() {
     App::new()

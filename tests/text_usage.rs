@@ -1,5 +1,5 @@
 use bevy::prelude::*;
-use bevy_mod_billboard::prelude::*;
+use bevy_billboard::prelude::*;
 
 // TODO: Doesn't work yet. WinitPlugin is incompatible with integration tests.
 #[test]

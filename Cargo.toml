@@ -1,17 +1,16 @@
 [package]
-name = "bevy_mod_billboard"
-version = "0.8.0"
+name = "bevy_billboard"
+version = "0.1.0"
 edition = "2021"
 description = "Billboard text and texture support for bevy"
 license = "MIT OR Apache-2.0"
-repository = "https://github.com/kulkalkul/bevy_mod_billboard.git"
-homepage = "https://github.com/kulkalkul/bevy_mod_billboard.git"
-documentation = "https://docs.rs/bevy_mod_billboard"
+repository = "https://github.com/eira-fransham/bevy_billboard.git"
+documentation = "https://docs.rs/bevy_billboard"
 readme = "README.md"
-keywords = [ "bevy", "gamedev", "graphics", "billboard", "3dtext" ]
-categories = [ "rendering", "game-development" ]
-authors = [ "Bora Ülker" ]
-exclude = [ "images", "assets" ]
+keywords = ["bevy", "gamedev", "graphics", "billboard", "3dtext"]
+categories = ["rendering", "game-development"]
+authors = ["Bora Ülker"]
+exclude = ["images", "assets"]
 
 # See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
 
